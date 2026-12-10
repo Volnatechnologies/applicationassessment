@@ -1,4 +1,4 @@
-# Volna CRM — Multi-Tenant Lead Management API
+# Volna CRM — Lead Management Backend Module
 
 A production-oriented Spring Boot REST API for multi-tenant CRM lead management with stateless JWT authentication, role-based access control (RBAC), Flyway schema migrations, and PostgreSQL data isolation.
 
